@@ -3,6 +3,7 @@ title: 管理目录视图配置
 description: 了解如何查看为B2B共享目录创建的Adobe Commerce Optimizer目录视图，并分配保护它们的受限访问密钥。
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # 管理目录视图配置
 
 >[!NOTE]
 >
->本主题介绍使用Adobe Commerce Optimizer Connector for B2B为Commerce部署实施的目录视图。 如果您将Adobe Commerce as a Cloud Service与促销服务以及可组合的目录数据模型(CCDM)一起使用，请参阅“使用CCDM的促销服务”指南&#x200B;_中的“设置[目录视图](../optimizer/setup/catalog-view.md)”_。
+>本主题介绍使用Adobe Commerce Optimizer Connector for B2B为Commerce部署实施的目录视图。 如果您将Adobe Commerce as a Cloud Service与促销服务以及可组合目录数据模型(CCDM)一起使用，请参阅&#x200B;_使用CCDM的促销服务指南_&#x200B;中的[管理B2B共享目录的目录视图](../optimizer/setup/catalog-view.md#b2b-catalog-views)。
 
 安装[!DNL Adobe Commerce Optimizer Connector for B2B]扩展后，“目录视图”页面会列出为自定义共享目录创建的[!DNL Adobe Commerce Optimizer] [目录视图投影](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"}。  _投影_&#x200B;是连接器将共享目录数据同步到[!DNL Adobe Commerce Optimizer]时创建的目录视图。 连接器为共享目录中的每个存储视图创建单独的投影，因此共享目录可以有多个目录视图。 在店面体验中，这些目录视图仅可供分配给相关共享目录的公司访问。
 
@@ -68,7 +69,7 @@ ht-degree: 0%
 
 要配置令牌生命周期或禁用令牌颁发，请参阅[服务> ACO目录视图](/help/configuration-reference/services/aco-catalog-view.md)。
 
-您可以查看这些目录视图，并从共享目录的&#x200B;_[!UICONTROL Catalog Views]_&#x200B;选项卡或关联公司的&#x200B;_[!UICONTROL Catalog Views]_&#x200B;部分管理其分配的密钥，这两个部分均列出相同的目录视图和当前密钥分配。 请参阅[编辑受限访问密钥](#edit-restricted-access-keys)，以了解每个位置的确切导航路径。
+您可以查看这些目录视图，并从共享目录的&#x200B;_[!UICONTROL Catalog Views]_选项卡或关联公司的_[!UICONTROL Catalog Views]_&#x200B;部分管理其分配的密钥，这两个部分均列出相同的目录视图和当前密钥分配。 请参阅[编辑受限访问密钥](#edit-restricted-access-keys)，以了解每个位置的确切导航路径。
 
 要监视到[!DNL Adobe Commerce Optimizer]的共享目录数据同步，请参阅[目录视图同步状态监视](/help/systems/catalog-view-sync-status.md)。
 
