@@ -1,6 +1,6 @@
 ---
 title: 目录视图
-description: 了解目录视图是什么以及如何创建它们以按业务结构、策略和定价整理产品目录。
+description: 了解什么是目录视图以及如何为B2C和B2B项目创建目录视图，以按业务结构、策略和定价组织产品目录。
 role: Admin, Developer
 recommendations: noCatalog
 badgeSaas: label="仅限SaaS" type="Positive" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于使用CCDM设置的Adobe Commerce as a Cloud Service实例（Adobe管理的SaaS基础架构）。"
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -65,16 +65,16 @@ Commerce基金会仍然是产品和价格的真实来源。 产品和价格数�
 
 1. 登录到Unified Experience中的[Commerce管理员](../../getting-started/admin-unified-experience.md)，然后选择配置了CCDM的Adobe Commerce as a Cloud Service实例。
 1. 在左侧导航中，转到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Catalog Views]**。
-1. 选择&#x200B;**[!UICONTROL Create catalog view]**。
+1. Select **[!UICONTROL Create catalog view]**。
 1. 输入目录视图的名称。
-1. 为店面上下文选择[目录源](catalog-sources.md)。
+1. Select店面上下文的[目录源](catalog-sources.md)。
 1. 将相关的[策略](policies.md)与目录视图关联。
 1. 通过[配置价格手册可用性](pricebooks.md)，将相关价格手册与目录视图关联。
 1. 创建目录视图。
 
-## B2B目录视图
+## 管理B2B分片目录的目录视图
 
-对于B2B实施，本机同步将从Commerce Foundation中的B2B配置生成目录视图、策略和价格手册。 在Commerce Foundation中管理底层B2B目录和公司关系，而不是在CCDM中手动创建重复结构。
+对于B2B实施，本机同步将从B2B公司以及Commerce Foundation中的共享目录配置生成目录视图、策略和价格手册。 在Commerce Foundation中管理底层B2B目录和公司关系，而不是在CCDM中手动创建重复结构。
 
 有关设置说明，请参阅[创建共享目录](../../b2b/catalog-shared-create.md)和[将公司分配给共享目录](../../b2b/catalog-shared-assign-companies.md)。
 
