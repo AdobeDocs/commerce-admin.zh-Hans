@@ -3,8 +3,7 @@ user-guide-title: AI产品发现指南
 user-guide-description: 了解目录扩充和PDP扩充如何通过以购物者为中心的复制和结构化产品数据来改进AI辅助产品发现。
 breadcrumb-title: AI产品发现
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
