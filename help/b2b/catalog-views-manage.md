@@ -2,7 +2,7 @@
 title: 管理目录视图配置
 description: 了解如何查看为B2B共享目录创建的Adobe Commerce Optimizer目录视图，并分配保护它们的受限访问密钥。
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
+last-update: 2026-12-01
 badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
