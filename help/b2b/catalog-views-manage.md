@@ -2,8 +2,8 @@
 title: 管理目录视图配置
 description: 了解如何查看为B2B共享目录创建的Adobe Commerce Optimizer目录视图，并分配保护它们的受限访问密钥。
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
-badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
+last-update: 2026-12-01
+badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
@@ -69,7 +69,7 @@ ht-degree: 0%
 
 要配置令牌生命周期或禁用令牌颁发，请参阅[服务> ACO目录视图](/help/configuration-reference/services/aco-catalog-view.md)。
 
-您可以查看这些目录视图，并从共享目录的&#x200B;_[!UICONTROL Catalog Views]_&#x200B;选项卡或关联公司的&#x200B;_[!UICONTROL Catalog Views]_&#x200B;部分管理其分配的密钥，这两个部分均列出相同的目录视图和当前密钥分配。 请参阅[编辑受限访问密钥](#edit-restricted-access-keys)，以了解每个位置的确切导航路径。
+您可以查看这些目录视图，并从共享目录的&#x200B;_[!UICONTROL Catalog Views]_选项卡或关联公司的_[!UICONTROL Catalog Views]_&#x200B;部分管理其分配的密钥，这两个部分均列出相同的目录视图和当前密钥分配。 请参阅[编辑受限访问密钥](#edit-restricted-access-keys)，以了解每个位置的确切导航路径。
 
 要监视到[!DNL Adobe Commerce Optimizer]的共享目录数据同步，请参阅[目录视图同步状态监视](/help/systems/catalog-view-sync-status.md)。
 
