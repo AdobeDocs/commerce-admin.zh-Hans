@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->创建帐户后，Adobe建议您为Adobe ID](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)设置[两步验证。
+>创建帐户后，Adobe建议您为Adobe ID[&#128279;](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)设置两步验证。
 
 ## 登录到您的[!DNL Commerce]帐户 {#sign-in-to-your-commerce-account}
 
