@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: 2658
+source-wordcount: '2660'
 ht-degree: 1%
-
 ---
-
 # Adobe Commerce上的HIPAA准备工作
 
 {{ee-feature}}
@@ -354,4 +352,4 @@ Adobe Commerce中的HIPAA客户搜索结果限制功能通过限制对受保护�
 
 - **[高级报告服务设置](../../getting-started/business-intelligence.md)** — 此配置设置已禁用，以防止将PHI用于分析和报告。
 
-- **[目录扩充](../../catalog/catalog-enrichment.md)** — 此功能已禁用，因为它依赖于未支持HIPAA的AI服务（[!DNL Commerce Catalog Agent]和[!DNL Adobe LLM Optimizer]），这些服务分析超出HIPAA就绪边界之外的店面和目录信号。 启用此功能可能会将PHI公开给Adobe的HIPAA就绪服务未涵盖的系统。
+- **[目录和PDP扩充](../../ai-product-discovery/guide-overview.md)** — 此功能已禁用，因为它依赖于未支持HIPAA的AI服务（[!DNL Commerce Catalog Agent]和[!DNL Adobe Brand Visibility]），这些服务分析超出HIPAA就绪边界之外的店面和目录信号。 启用此功能可能会将PHI公开给Adobe的HIPAA就绪服务未涵盖的系统。

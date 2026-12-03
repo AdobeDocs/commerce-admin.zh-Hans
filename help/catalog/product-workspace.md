@@ -34,18 +34,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '467'
 ht-degree: 0%
 ---
 # 产品工作区
 
 所有产品类型的产品工作区基本上相同，尽管字段选择会根据使用的属性集而发生更改。 产品属性位于表单顶部，其后是产品信息的可展开部分。 首次保存新产品时，_[!UICONTROL Store View]_&#x200B;选择器将显示在表单的左上角。
-
->[!NOTE]
->
->应用的目录扩充更新显示在表单顶部的产品名称和&#x200B;**[!UICONTROL Content]**&#x200B;部分中。 有关详细信息，请参阅[目录扩充](catalog-enrichment.md)。
 
 ![产品工作区](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 

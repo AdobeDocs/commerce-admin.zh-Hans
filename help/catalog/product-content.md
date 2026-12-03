@@ -29,18 +29,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '325'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # 产品设置 — [!UICONTROL Content]
 
 _[!UICONTROL Content]_&#x200B;部分用于输入和编辑产品页面上显示的主要产品说明。 简短描述可用于大多数RSS源，也可能出现在目录列表中，具体取决于[主题](../content-design/themes.md)。
-
->[!NOTE]
->
->目录扩充可以将AI建议的更新应用于此部分中的产品名称和详细说明。 有关详细信息，请参阅[目录扩充](catalog-enrichment.md)。
 
 ## 在[!DNL Page Builder]中添加产品说明
 
