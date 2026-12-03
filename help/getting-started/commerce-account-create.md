@@ -1,7 +1,7 @@
 ---
 title: 创建和访问您的Commerce帐户
 description: 了解如何创建[!DNL Commerce]帐户、使用Adobe ID登录、链接您的图像ID、重置密码以及与受信任的用户共享帐户访问权限。
-badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
+badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
 exl-id: 45f938c8-9bd9-4bd3-ac12-cce722a61e03
 feature: User Account
 TQID: 'https://experienceleague.adobe.com/yLnMGRFDtzHhx0bEg5QhKJWc2cr-psvuq9RMEhbHX0s'
@@ -56,7 +56,7 @@ ht-degree: 0%
 - 了解[帐户所有权和许可证](#account-ownership-and-licenses)如何影响您的访问和支持权利，包括如何查找您的[!DNL Commerce]组织。
 - 共享对您帐户的访问权限。
 
-要[提交您的第一个支持案例](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)或在特定店面之外管理您的Adobe Commerce关系，请从创建或访问您的[!DNL Commerce]帐户开始。
+要[提交您的第一个支持案例](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)或在特定店面之外管理您的Adobe Commerce关系，请从创建或访问您的[!DNL Commerce]帐户开始。
 
 在[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login)上访问您的[!DNL Commerce]帐户。 您可用的信息和服务取决于帐户所有权、权限和贵组织的权利。
 
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->创建帐户后，Adobe建议您为Adobe ID[&#128279;](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)设置两步验证。
+>创建帐户后，Adobe建议您为Adobe ID[&#128279;](https://helpx.adobe.com/cn/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)设置两步验证。
 
 ## 登录到您的[!DNL Commerce]帐户 {#sign-in-to-your-commerce-account}
 
@@ -159,7 +159,7 @@ ht-degree: 0%
 | 具有Adobe ID，但尚未提供图像ID | 仅使用其他Adobe产品，或者从未从[!DNL Commerce]帐户登录页面登录。 | 使用Adobe ID登录到[Adobe Commerce帐户](https://account.magento.com/customer/account/login)。 | 首次成功登录将创建[!DNL Commerce]帐户和图像ID | 会自动创建和链接图像ID |
 | 旧映像ID为旧[!DNL Commerce]客户 | 具有历史图像ID，但不具有Adobe ID | 在<https://account.adobe.com>处使用与现有图像ID相同的电子邮件创建一个Adobe ID | 使用&#x200B;**[!UICONTROL Sign in with Adobe ID]**&#x200B;登录[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login) | 现有图像ID已链接到新的Adobe ID |
 | 将帐户转移给新所有者或电子邮件地址 | 正确的路径取决于当前所有者和新所有者是否已具有Adobe ID和图像ID | 在[转移Adobe Commerce帐户](commerce-account-transfer.md)中标识您的转移类型。 某些传输路径使用临时电子邮件地址。 | 完成Adobe ID电子邮件更改后，新所有者会提交支持请求，以便支持团队可以更新帐户记录。 | 新所有者具有[!DNL Commerce]帐户。 云项目所有权不会更改。 |
-| 仅使用云项目登录(accounts.magento.cloud) | 可以访问云项目，但无法访问经典[!DNL Commerce]帐户。 | 继续将Adobe ID用于云项目 | 如果需要商城/许可证，请使用同一Adobe ID登录[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login)。 | 已创建经典[!DNL Commerce]帐户和图像ID并将其链接到Adobe ID。 云项目访问权限保持独立。 要连接您的accounts.magento.cloud和Magento.com登录，请参阅[链接Magento.com和accounts.magento.cloud帐户登录](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)。 |
+| 仅使用云项目登录(accounts.magento.cloud) | 可以访问云项目，但无法访问经典[!DNL Commerce]帐户。 | 继续将Adobe ID用于云项目 | 如果需要商城/许可证，请使用同一Adobe ID登录[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login)。 | 已创建经典[!DNL Commerce]帐户和图像ID并将其链接到Adobe ID。 云项目访问权限保持独立。 要连接您的accounts.magento.cloud和Magento.com登录，请参阅[链接Magento.com和accounts.magento.cloud帐户登录](https://experienceleague.adobe.com/zh-hans/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)。 |
 
 如果您需要[!DNL Commerce]权限，但未看到图像ID，请使用使用与这些权限关联的电子邮件地址的Adobe ID登录到[[!DNL Commerce] 帐户](https://account.magento.com/customer/account/login)。 如果仍不显示图像ID或授权，请联系支持或帐户所有者。
 
@@ -174,7 +174,7 @@ ht-degree: 0%
 - 如果您不是帐户所有者，请[先创建您的 [!DNL Commerce] 帐户](#create-a-commerce-account)，然后要求帐户所有者授予您[共享访问权限](#providing-shared-access-to-your-commerce-account)，这将为您授予对该帐户的有限访问权限。
 - 如果帐户所有者自2022年8月起未登录，则必须使用与其MAGE ID相同的电子邮件地址创建一个Adobe ID。 在授予共享访问权限之前，他们必须将Adobe ID关联到图像ID。 查看[登录到您的 [!DNL Commerce] 帐户](#sign-in-to-your-commerce-account)。
 - 如果帐户所有者已离开公司，不再具有对该帐户的访问权限，或者您需要将该帐户转移到其他电子邮件地址，请使用[帐户转移流程](commerce-account-transfer.md)将所有权转移到新联系人或电子邮件地址。
-- 如果在提交[支持案例](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)时找不到您的[!DNL Commerce]组织，请检查以下各项：
+- 如果在提交[支持案例](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)时找不到您的[!DNL Commerce]组织，请检查以下各项：
   - 确认您选择了正确的组织。
   - 确认您的帐户具有所需的支持权利。
   - 如果两者都正确，请联系支持或帐户所有者以调查您的帐户与组织之间的关联。
@@ -202,4 +202,4 @@ ht-degree: 0%
 >- [共享 [!DNL Commerce] 帐户](commerce-account-share.md) — 向受信任的用户授予有限访问权限
 >- [转移Adobe Commerce帐户](commerce-account-transfer.md) — 将所有权转移到新联系人或电子邮件地址
 >- [保护您的 [!DNL Commerce] 帐户](commerce-account-secure.md) — 启用双重身份验证
->- 适用于Adobe Commerce的[Experience League支持用户指南](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) — 提交和管理支持案例
+>- 适用于Adobe Commerce的[Experience League支持用户指南](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) — 提交和管理支持案例
