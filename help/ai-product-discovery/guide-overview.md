@@ -21,7 +21,7 @@ ht-degree: 0%
 
 观看以下视频，了解产品发现为何重要以及如何使用Adobe Commerce改进AI代理如何访问、理解产品并将产品与购物者意图匹配起来。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492331?captions=chi_hans)
 
 购物者通常会描述需求、用途或偏好，而不是搜索准确的产品名称或技术属性。 为了将这些请求与相关产品进行匹配，AI代理需要对于购物者具有结构化和意义的产品信息。
 
