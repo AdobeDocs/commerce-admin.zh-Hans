@@ -2,9 +2,9 @@
 title: AI产品发现
 description: 了解[!DNL Adobe Commerce]目录扩充和PDP扩充如何解决结构化产品数据和以购物者为中心的副本中的缺口，以进行AI产品发现。
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # AI产品发现
@@ -18,6 +18,10 @@ ht-degree: 0%
 - [!DNL Adobe Commerce]管理员负责目录数据、服务和管理员访问权限。
 
 ## 为什么产品发现很重要
+
+观看以下视频，了解产品发现为何重要以及如何使用Adobe Commerce改进AI代理如何访问、理解产品并将产品与购物者意图匹配起来。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492331?captions=chi_hans)
 
 购物者通常会描述需求、用途或偏好，而不是搜索准确的产品名称或技术属性。 为了将这些请求与相关产品进行匹配，AI代理需要对于购物者具有结构化和意义的产品信息。
 
