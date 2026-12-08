@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # 优惠券代码
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->[!BADGE 仅限PaaS]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"}在创建优惠券之前，请使用`bin/magento cron:run`命令验证cron是否正在运行。 有关详细信息，请参阅&#x200B;_配置指南_&#x200B;中的从命令行[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)运行cron 。
+>[!BADGE 仅限PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"}在创建优惠券之前，请使用`bin/magento cron:run`命令验证cron是否正在运行。 有关详细信息，请参阅&#x200B;_配置指南_&#x200B;中的从命令行](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)运行cron [。
 
 ### 方法1：创建特定优惠券
 
@@ -154,7 +154,7 @@ ht-degree: 0%
 
      **选项2：**&#x200B;分配给现有更新：
 
-     - 选择&#x200B;**[!UICONTROL Assign to Another Update]**。
+     - Select **[!UICONTROL Assign to Another Update]**。
 
      - 在列表中查找更新，然后单击&#x200B;**[!UICONTROL Select]**。
 
@@ -213,21 +213,27 @@ ht-degree: 0%
 
 通过选择文件格式并单击&#x200B;**[!UICONTROL Export]**，可以将优惠券代码导出为CSV或Excel XML文件。
 
-要删除优惠券代码，请从列表中选择一个或多个代码。 从&#x200B;**[!UICONTROL Actions]**&#x200B;选择器中选择`Delete`，然后单击&#x200B;**[!UICONTROL Submit]**。
+要删除优惠券代码，请从列表中选择一个或多个代码。 从&#x200B;**[!UICONTROL Actions]**&#x200B;选择器中Select `Delete`，然后单击&#x200B;**[!UICONTROL Submit]**。
 
 ### 方法3：自定义优惠券代码
 
-仅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于Adobe Commerce as a Cloud Service和Adobe Commerce Optimizer项目（Adobe管理的SaaS基础架构）。"}
+仅[!BADGE SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于Adobe Commerce as a Cloud Service和Adobe Commerce Optimizer项目（Adobe管理的SaaS基础架构）。"}
 
 创建[购物车价格规则](price-rules-cart.md)后，您可以手动将自定义优惠券代码添加到该规则中。
 
 1. 在&#x200B;_管理员_&#x200B;侧边栏中，转到&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**，然后选择要将自定义优惠券代码添加到的规则。
 
-1. 展开&#x200B;**[!UICONTROL Manage Coupon Codes]**&#x200B;部分，然后单击&#x200B;**[!UICONTROL Add Coupon Code]**。
+1. 展开&#x200B;**[!UICONTROL Manage Coupon Codes]**&#x200B;部分，然后单击&#x200B;**[!UICONTROL Add Custom Coupon]**。
+
+   网格包含一列&#x200B;**[!UICONTROL Expiration]**，该列以存储的时区显示每个优惠券的过期日期。 您可以按此列筛选和排序网格。
 
    ![自定义优惠券代码](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL Add Custom Coupon]**&#x200B;对话框中，输入要用于购物车价格规则的优惠券代码，然后单击&#x200B;**[!UICONTROL Save]**。
+1. 在&#x200B;**[!UICONTROL Add Custom Coupon]**&#x200B;对话框中，输入要用于购物车价格规则的优惠券代码。
+
+1. （可选）如果为规则启用了&#x200B;**[!UICONTROL Use individual coupon expiration dates]**，请使用&#x200B;_日历_ （![日历图标](../assets/icon-calendar.png)）为优惠券选择&#x200B;**[!UICONTROL Expiration Date]**。 日期和时间以商店所在时区为准。 对于没有自身到期日期的优惠券，将该字段留空。
+
+1. 单击&#x200B;**[!UICONTROL Save]**。
 
    ![添加优惠券代码](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -235,7 +241,7 @@ ht-degree: 0%
 
 要删除自定义优惠券代码，请在网格中选择要删除的代码，然后从&#x200B;**[!UICONTROL Actions]**&#x200B;选择器中选择&#x200B;**[!UICONTROL Delete]**。
 
-要编辑自定义优惠券代码或查看使用情况详细信息，请单击&#x200B;**[!UICONTROL Actions]**&#x200B;列中的&#x200B;**[!UICONTROL Edit]**。
+要编辑自定义优惠券代码、更改其过期日期或查看使用情况详细信息，请单击&#x200B;**[!UICONTROL Actions]**&#x200B;列中的&#x200B;**[!UICONTROL Edit]**。
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,9 +249,26 @@ ht-degree: 0%
 
 ![编辑优惠券代码](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+当您导出优惠券代码时，该文件包含一个`Expiration (UTC)`列，其中每个优惠券的过期日期均为UTC时区。
+
+#### 优惠券到期日期
+
+默认情况下，购物车价格规则的所有优惠券代码将在规则的&#x200B;**[!UICONTROL To]**&#x200B;日期过期。 要在不同时间结束单个自定义优惠券代码（例如，在社交媒体代码之前结束的电子邮件促销活动代码），请在[规则设置](price-rules-cart-create.md#step-1-add-a-rule)中打开&#x200B;**[!UICONTROL Use individual coupon expiration dates]**。 此选项适用于将&#x200B;**[!UICONTROL Coupon]**&#x200B;设置为`Specific Coupon`且已关闭&#x200B;**[!UICONTROL Use Auto Generation]**&#x200B;的规则。
+
+![使用单个优惠券过期日期](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+打开该选项时：
+
+- 每个自定义优惠券代码都会在其自身的到期日期或规则的&#x200B;**[!UICONTROL To]**&#x200B;日期（以先到者为准）停止工作。 晚于规则的&#x200B;**[!UICONTROL To]**&#x200B;日期的到期日期不起作用。
+- 没有过期日期的优惠券代码遵循规则的&#x200B;**[!UICONTROL From]**&#x200B;和&#x200B;**[!UICONTROL To]**&#x200B;日期。
+- 无法保存过去的过期日期。
+- 规则的主优惠券代码没有自己的到期日期。
+
+禁用该选项后，将会存储但不会强制实施优惠券过期日期，并且所有优惠券代码都将遵循该规则的日期。
+
 #### 批量导入自定义优惠券代码
 
-如果您有预定义优惠券代码的列表，则可以从CSV文件将它们附加到购物车价格规则，而不是单独添加每个代码。 CSV文件应仅包含一列带有优惠券代码的文件。
+如果您有预定义优惠券代码的列表，则可以从CSV文件将它们附加到购物车价格规则，而不是单独添加每个代码。 CSV文件可以由一列带优惠券代码的内容组成，也可以包含每个代码的可选到期日期。
 
 1. 在&#x200B;_管理员_&#x200B;侧边栏中，转到&#x200B;**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**，然后选择要将自定义优惠券代码导入到的规则。
 
@@ -268,6 +291,30 @@ ht-degree: 0%
 
    {style="table-layout:auto"}
 
+   要设置过期日期，请添加包含`code`列和`expiration_date`列的标题行。 多列文件必须包含标题行。 忽略其他列。
+
+   | 列 | 描述 |
+   |--------|-------------|
+   | `code` | 必需。 优惠券代码。 |
+   | `expiration_date` | 可选。 过期日期(UTC)，采用`YYYY-MM-DD`或`YYYY-MM-DD HH:MM:SS`格式。 没有时间的日期将在当天(`23:59:59` UTC)结束时过期。 对于没有自身到期日期的优惠券，将值保留为空。 |
+
+   {style="table-layout:auto"}
+
+   示例：
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >仅当为规则启用了&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;时才强制实施过期日期。 禁用该选项后，将导入日期但不强制执行，并且导入结果将显示一条通知。
+   >
+   >日期在过去的行不会被导入，并报告为无效。 日期格式无效的行也不会导入。 已存在的代码将被跳过，并且不会更新其到期日期。
+
    选择文件后，对话框显示一个&#x200B;**[!UICONTROL Preview]**，其中显示了准备导入的代码数以及来自文件的第一个代码的示例。
 
    ![导入优惠券对话框](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
@@ -276,7 +323,7 @@ ht-degree: 0%
 
    ![导入优惠券结果](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-要监视导入的进度和详细结果，请单击&#x200B;**[!UICONTROL View progress in Bulk Actions Log]**，或转到&#x200B;**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**。 每个导入都在&#x200B;**[!UICONTROL Bulk Actions]**&#x200B;中显示为一个条目，并选择一个条目。
+要监视导入的进度和详细结果，请单击&#x200B;**[!UICONTROL View progress in Bulk Actions Log]**，或转到&#x200B;**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**。 每个导入都在&#x200B;**[!UICONTROL Bulk Actions]**中显示为一个条目，并选择一个条目。
 
 ## 优惠券报告
 
