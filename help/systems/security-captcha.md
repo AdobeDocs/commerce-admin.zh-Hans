@@ -4,7 +4,7 @@ description: 了解如何配置验证码以进行管理员访问和注册客户�
 exl-id: b2867ad5-7d48-4e9f-b84e-3cf0a14ec16f
 role: Admin
 feature: Configuration, Security
-badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/zh-hans/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
+badgePaas: label="仅限PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="仅适用于云项目（Adobe管理的PaaS基础架构）和内部部署项目上的Adobe Commerce 。"
 TQID: https://experienceleague.adobe.com/w7DLKLlK4MsGrK9kOw3-dsgEUqsGhszgjiZ7F9Vr0ak
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
 workflow-type: tm+mt
-source-wordcount: 992
+source-wordcount: '992'
 ht-degree: 0%
-
 ---
-
 # 验证码
 
 验证码是一种可视设备，可确保人(而不是计算机（或“机器人”）)与站点进行交互。 CAPTCHA是&#x200B;_Complete Automated Public Turing测试的缩写，用于区分计算机和人_。 它可用于管理员访问和注册客户启动的各种店面操作。 Adobe Commerce和Magento Open Source支持本主题和[Google reCAPTCHA](security-google-recaptcha.md)中所述的标准CAPTCHA。
@@ -75,15 +73,15 @@ ht-degree: 0%
 
      要添加您自己的字体，该字体文件必须与Commerce安装位于同一目录中，并且必须在`app/code/Magento/Captcha/etc`处的Captcha模块的`config.xml`文件中声明。
 
-   - 选择以下&#x200B;**[!UICONTROL Forms]**&#x200B;中要使用CAPTCHA的任何一个。 要选择多个表单，请按住Ctrl键(PC)或Command键(Mac)。
+   - Select将使用CAPTCHA的以下任何&#x200B;**[!UICONTROL Forms]**。 要选择多个表单，请按住Ctrl键(PC)或Command键(Mac)。
 
-      - `Admin Login`
-      - `Admin Forgot Password`
+     - `Admin Login`
+     - `Admin Forgot Password`
 
    - 将&#x200B;**[!UICONTROL Displaying Modes]**&#x200B;设置为以下项之一：
 
-      - `Always` — 始终需要CAPTCHA才能登录到管理员。
-      - `After number of attempts to login` — 此选项仅适用于“管理员登录”表单。 选中后，将显示&#x200B;_[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;字段。 输入要允许的登录尝试次数。 值为0 （零）类似于将“显示模式”设置为`Always`。
+     - `Always` — 始终需要CAPTCHA才能登录到管理员。
+     - `After number of attempts to login` — 此选项仅适用于“管理员登录”表单。 选中后，将显示&#x200B;_[!UICONTROL Number of Unsuccessful Attempts to Login]_字段。 输入要允许的登录尝试次数。 值为0 （零）类似于将“显示模式”设置为`Always`。
 
      为了跟踪失败的登录尝试次数，每次尝试使用一个电子邮件地址和一个IP地址登录都会被计数。 允许从同一IP地址登录的最大次数是1,000。 此限制仅在启用CAPTCHA时适用。
 
@@ -119,25 +117,25 @@ ht-degree: 0%
 
      要添加您自己的字体，字体文件必须与Commerce安装位于同一目录中，并且必须在CAPTCHA模块的`config.xml`文件中声明。
 
-   - 选择以下&#x200B;**[!UICONTROL Forms]**&#x200B;中要使用CAPTCHA的任何一个。 要选择多个表单，请按住Ctrl键(PC)或Command键(Mac)。
+   - Select将使用CAPTCHA的以下任何&#x200B;**[!UICONTROL Forms]**。 要选择多个表单，请按住Ctrl键(PC)或Command键(Mac)。
 
-      - `Applying coupon code`
-      - `Checkout/Placing Order`
-      - `Create user`
-      - `Login`
-      - `Forgot password`
-      - `Contact Us`
-      - `Change password`
-      - `Share Wishlist Form`
-      - `Payflow Pro` （请参阅[安全修补程序](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _知识库_&#x200B;文章）
-      - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg)（仅限Magento Open Source）
-      - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce）
-      - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg)（仅适用于Adobe Commerce B2B）
+     - `Applying coupon code`
+     - `Checkout/Placing Order`
+     - `Create user`
+     - `Login`
+     - `Forgot password`
+     - `Contact Us`
+     - `Change password`
+     - `Share Wishlist Form`
+     - `Payflow Pro` （请参阅[安全修补程序](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _知识库_&#x200B;文章）
+     - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg)（仅限Magento Open Source）
+     - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce）
+     - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg)（仅适用于Adobe Commerce B2B）
 
    - 将&#x200B;**[!UICONTROL Displaying Mode]**&#x200B;设置为以下项之一：
 
-      - `Always` — 始终需要CAPTCHA才能访问选定的表单。
-      - `After number of attempts to login` — 输入验证码出现之前的登录尝试次数。 值0（零）类似于“始终”。 选中后，将显示失败的登录尝试次数。 此选项不适用于“忘记密码”表单，该表单如果启用，将始终显示CAPTCHA。
+     - `Always` — 始终需要CAPTCHA才能访问选定的表单。
+     - `After number of attempts to login` — 输入验证码出现之前的登录尝试次数。 值0（零）类似于“始终”。 选中后，将显示失败的登录尝试次数。 此选项不适用于“忘记密码”表单，该表单如果启用，将始终显示CAPTCHA。
 
    - 对于&#x200B;**[!UICONTROL Number of Unsuccessful Attempts to Login]**，输入客户在验证码出现之前不能成功登录的次数。 如果设置为零(`0`)，则始终使用CAPTCHA。
 
