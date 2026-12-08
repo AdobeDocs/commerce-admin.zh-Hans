@@ -2,9 +2,9 @@
 title: AI产品发现发行说明
 description: 有关目录和PDP扩充功能、修复、升级指导、支持的Commerce版本以及已知问题，请查看AI产品发现发行说明。
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # AI产品发现发行说明
@@ -14,6 +14,22 @@ ht-degree: 0%
 ![新](../assets/new.svg)新功能
 ![已修复问题](../assets/fix.svg)修复和改进
 ![已知问题](../assets/bug.svg)已知问题
+
+## 发行版本2.1.4 {#release-2-1-4}
+
+*2026年12月8日*
+
+在PHP 8.3到8.5上[!BADGE 支持]{type=Informative tooltip="支持"}[!DNL Adobe Commerce] 2.4.9、2.4.8和2.4.7。
+
+版本2.1.4修复了以下情况：当从商店基本URL以外的其他主机或端口为管理员提供服务时，使用Adobe ID登录。
+
+### 修复和改进功能 {#fixes-2-1-4}
+
+![修复了问题&#x200B;](../assets/fix.svg)**Adobe ID在自定义管理员URL上的登录** — 现在，当管理员URL使用与商店的基本URL不同的主机或端口时，您可以使用您的Adobe ID登录。 以前，登录失败，错误为`This page must be opened by the catalog-enrichment component.`。无需更改配置。
+
+>[!IMPORTANT]
+>
+>如果您的主题覆盖目录扩充扩展的`app.phtml`模板，请更新主题以将请求传递给`CommerceServicesConfig::getCommerceBaseUrl()`，就像扩展模板一样。 如果未进行该更改，则在升级后无法加载目录扩充页面。
 
 ## 发行版本2.1.3 {#release-2-1-3}
 
