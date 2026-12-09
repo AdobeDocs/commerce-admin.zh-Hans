@@ -37,9 +37,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: ce37b0c2df1f0d1b410cf3487e650d839ce4f8b5
 workflow-type: tm+mt
-source-wordcount: '3608'
+source-wordcount: '3712'
 ht-degree: 0%
 ---
 
@@ -61,9 +61,9 @@ ht-degree: 0%
 
 1. 要建立规则的[范围](../getting-started/websites-stores-views.md#scope-settings)，请执行以下操作：
 
-   - 选择要提供促销的&#x200B;**[!UICONTROL Websites]**。
+   - 在促销活动可用的&#x200B;**[!UICONTROL Websites]**&#x200B;上Select。
 
-   - 选择将应用促销的&#x200B;**[!UICONTROL Customer Groups]**。
+   - 将促销应用于的&#x200B;**[!UICONTROL Customer Groups]** Select。
 
      如果您希望促销活动仅对注册客户可用，请&#x200B;**_不要_**&#x200B;选择`NOT LOGGED IN`选项。
 
@@ -90,6 +90,7 @@ ht-degree: 0%
 
    - ![Magento Open Source](../assets/open-source.svg)（仅限Magento Open Source）使用&#x200B;_日历_ （![日历图标](../assets/icon-calendar.png)）为促销选择&#x200B;**[!UICONTROL From]**&#x200B;和&#x200B;**[!UICONTROL To]**&#x200B;日期范围。
    - ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce as a Cloud Service）使用&#x200B;_日历_ （![日历图标](../assets/icon-calendar.png)）为促销选择&#x200B;**[!UICONTROL From]**&#x200B;和&#x200B;**[!UICONTROL To]**&#x200B;日期和时间范围。
+   - ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce as a Cloud Service）若要为每个[自定义优惠券代码](price-rules-cart-coupon.md#method-3-custom-coupon-codes)提供其自己的过期日期，请将&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;设置为`Yes`。 当&#x200B;**[!UICONTROL Coupon]**&#x200B;设置为`Specific Coupon`且&#x200B;**[!UICONTROL Use Auto Generation]**&#x200B;关闭时，此选项可用。 每个优惠券在自身到期日期或规则的&#x200B;**[!UICONTROL To]**&#x200B;日期（以先到者为准）停止工作。
 
 1. 输入一个数字，以定义与此同时处于活动状态的其他价格规则的“操作”设置相关的此价格规则的&#x200B;**[!UICONTROL Priority]**。
 
@@ -161,7 +162,7 @@ ht-degree: 0%
 
 1. 在条件的下一部分，单击&#x200B;_更多_ (**...**) 链接以显示输入字段，然后打开&#x200B;_选择器_ （![列表图标](../assets/icon-list-chooser.png)）以显示类别树。
 
-1. 选中要用作价格规则条件的类别的复选框，然后单击![添加图标](../assets/icon-checkmark-green-circle.png)图标以接受类别选择。
+1. Select选中要用作价格规则条件的类别的复选框，然后单击“![添加”图标](../assets/icon-checkmark-green-circle.png)图标以接受类别选择。
 
    该条件可以基于作为存储的[根类别](../catalog/category-root.md)的子级的任何类别。
 
@@ -230,13 +231,13 @@ ht-degree: 0%
 
 1. 展开&#x200B;**[!UICONTROL Conditions]**，单击“+”图标，然后从列表中选择&#x200B;**[!UICONTROL Real-Time CDP Audience]**。
 
-   ![选择Real-Time CDP受众条件](./assets/rtcdp-conditions.png){width="300"}
+   ![Select Real-Time CDP受众条件](./assets/rtcdp-conditions.png){width="300"}
 
-1. 选择&#x200B;_更多_ (**...**) 图标，单击&#x200B;**[!UICONTROL Open Chooser]**，然后查看所有可用的Real-Time CDP受众。
+1. Select _更多_ (**...**) 图标，单击&#x200B;**[!UICONTROL Open Chooser]**，然后查看所有可用的Real-Time CDP受众。
 
    ![查看Real-Time CDP受众](./assets/rtcdp-conditions-chooser.png){width="600" zoomable="yes"}
 
-1. 选择要用于购物车价格规则的Real-Time CDP受众。
+1. Select要用于购物车价格规则的Real-Time CDP受众。
 
    | 选项 | 描述 |
    |------|-----------|
@@ -267,7 +268,7 @@ ht-degree: 0%
    | `Fixed amount discount` | 通过从购物车中每个合格项目的原始价格减去固定金额来折扣项目。 例如：在[!UICONTROL Discount Amount]中输入`10`以获取比原始价格低10美元的更新价格。 |
    | 整个购物车的固定金额折扣 | 通过从购物车总计中减去固定金额对整个购物车进行折扣。 例如：在[!UICONTROL Discount Amount]中输入10将从购物车总计中减去$10。 默认情况下，折扣仅适用于购物车小计。 要将折扣分别应用于小计和运费，请使用&#x200B;_[!UICONTROL Apply to Shipping Amount]_&#x200B;选项。 |
    | `Buy X get Y free` | 定义客户必须购买的数量X以免费接收相同产品/变体&#x200B;**的数量Y**。 （[!UICONTROL Discount Amount]为Y。） 购物车中必须存在/添加了相同项目的X+Y总数量才能应用折扣。 |
-   | `Free Gift` | 在满足规则条件时，将免费礼品添加到购物车。 选择要添加到购物车的免费产品和数量。 <br/><br/>**注意：** ![Adobe Commerce](../assets/adobe-logo.svg)这是一项仅在Adobe Commerce中提供的专有功能，在Magento Open Source中不可用。 （[了解更多](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/user-guides/home#product-editions)） <br/><br/>Luma店面不支持此功能。 它可通过[GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)访问，并可在Edge Delivery Services (EDS)店面中使用。 |
+   | `Free Gift` | 在满足规则条件时，将免费礼品添加到购物车。 Select免费产品和添加到购物车的数量。 <br/><br/>**注意：** ![Adobe Commerce](../assets/adobe-logo.svg)这是一项仅在Adobe Commerce中提供的专有功能，在Magento Open Source中不可用。 （[了解更多](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/user-guides/home#product-editions)） <br/><br/>Luma店面不支持此功能。 它可通过[GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)访问，并可在Edge Delivery Services (EDS)店面中使用。 |
 
    {style="table-layout:auto"}
 
@@ -347,7 +348,7 @@ ht-degree: 0%
 
 1. 使用[搜索筛选器](../getting-started/admin-workspace.md)查找要与规则关联的块。
 
-1. 选中第一列中的复选框可将块与规则关联。
+1. Select第一列中的复选框，用于将块与规则关联。
 
    若要了解更多信息，请参阅价格规则中的[动态块](../content-design/dynamic-blocks-price-rules.md)。
 
@@ -376,9 +377,10 @@ ht-degree: 0%
 | [!UICONTROL Active] | （必需）确定规则在存储中是否处于活动状态。 选项： `Yes` / `No` |
 | [!UICONTROL Websites] | （必需）标识可以使用规则的网站。 |
 | [!UICONTROL Customer Groups] | （必需）标识应用规则的客户组。 |
-| [!UICONTROL Coupon] | （必需）指示优惠券是否与规则关联。 选项： <br/>**[!UICONTROL No Coupon]**— 没有与规则关联的优惠券。<br/>**[!UICONTROL Specific Coupon]** — 特定优惠券与规则关联。<br/>**[!UICONTROL Coupon Code]**— 出现提示时，输入客户必须输入才能利用促销的优惠券代码。<br/>**[!UICONTROL Use Auto Generation]** — 选中此复选框可自动生成多个可用于促销的优惠券代码。<br/>**[!UICONTROL Auto]**— 显示&#x200B;_[!UICONTROL Manage Coupon Codes]_&#x200B;部分以定义要生成的优惠券代码的格式。 |
+| [!UICONTROL Coupon] | （必需）指示优惠券是否与规则关联。 选项： <br/>**[!UICONTROL No Coupon]**— 没有与规则关联的优惠券。<br/>**[!UICONTROL Specific Coupon]** — 特定优惠券与规则关联。<br/>**[!UICONTROL Coupon Code]**— 出现提示时，输入客户必须输入才能利用促销的优惠券代码。<br/>**[!UICONTROL Use Auto Generation]** - Select选中此复选框可自动生成多个可用于促销的优惠券代码。<br/>**[!UICONTROL Auto]**— 显示&#x200B;_[!UICONTROL Manage Coupon Codes]_&#x200B;部分以定义要生成的优惠券代码的格式。 |
 | [!UICONTROL Uses per Coupon] | 确定优惠券代码的使用次数。 如果没有限制，请将该字段留空。 |
 | [!UICONTROL Uses per Customer] | 确定属于任何选定客户组的同一注册客户可以使用购物车价格规则的次数。 不适用于属于NOT LOGGED IN客户组的访客购物者，或者不适用于未登录到其帐户进行购买的客户。 对于无限制，请留空。 |
+| [!UICONTROL Use individual coupon expiration dates] | （仅限Adobe Commerce as a Cloud Service）在&#x200B;**[!UICONTROL Coupon]**&#x200B;设置为`Specific Coupon`且&#x200B;**[!UICONTROL Use Auto Generation]**&#x200B;关闭时可用。 当设置为`Yes`时，每个自定义优惠券代码将在自身的到期日期或规则的&#x200B;**[!UICONTROL To]**&#x200B;日期（以先到日期为准）停止工作。 当设置为`No`（默认）时，将存储优惠券过期日期，但不会强制执行。 请参阅[自定义优惠券代码](price-rules-cart-coupon.md#method-3-custom-coupon-codes)。 |
 | [!UICONTROL Priority] | 指示此规则相对于其他规则的优先级的数字。 从最高到最低的优先级为`0,1,2,3...` |
 | [!UICONTROL Public in RSS Feed] | 确定促销活动是否包含在商店的公共RSS信息源中。 选项： `Yes` / `No` |
 | [!UICONTROL From] | ![Magento Open Source](../assets/open-source.svg)（仅限Magento Open Source）可以使用优惠券的第一个日期。<br><br>![Adobe Commerce](../assets/adobe-logo.svg) （仅限[!DNL Adobe Commerce as a Cloud Service]）可以使用优惠券的日期和时间。 |
@@ -419,7 +421,7 @@ ht-degree: 0%
 
 | 字段 | 描述 |
 |--- |--- |
-| [!UICONTROL Apply] | 确定应用于购买的计算类型。 选项： <br/>**[!UICONTROL Percent of product price discount]**— 通过从原始价格中减去百分比来折扣项目。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`以获取比原始价格低10%的更新价格。<br/>**[!UICONTROL Fixed amount discount]**— 通过从购物车中每个合格项目的原始价格减去固定金额来折扣项目。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`以获取比原始价格低10美元的更新价格。<br/>**[!UICONTROL Fixed amount discount for whole cart]**— 通过从购物车小计中减去固定金额对整个购物车进行折扣。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`将从购物车小计中扣除$10。 默认情况下，折扣仅适用于购物车小计。 若要将折扣分别应用于小计和运费，请参阅_应用于运费金额&#x200B;_。<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**— 定义客户必须购买才能免费接收数量的数量。 （_[!UICONTROL Discount Amount]_&#x200B;为Y。） <br/>**[!UICONTROL Free Gift]**— 在满足规则条件时，将免费赠品添加到购物车。 选择要添加到购物车的免费产品和数量。 ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce）。 Luma店面不支持此功能。 它可通过[GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)访问，并可在Edge Delivery Services (EDS)店面中使用。 |
+| [!UICONTROL Apply] | 确定应用于购买的计算类型。 选项： <br/>**[!UICONTROL Percent of product price discount]**— 通过从原始价格中减去百分比来折扣项目。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`以获取比原始价格低10%的更新价格。<br/>**[!UICONTROL Fixed amount discount]**— 通过从购物车中每个合格项目的原始价格减去固定金额来折扣项目。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`以获取比原始价格低10美元的更新价格。<br/>**[!UICONTROL Fixed amount discount for whole cart]**— 通过从购物车小计中减去固定金额对整个购物车进行折扣。 例如：在&#x200B;_[!UICONTROL Discount Amount]_&#x200B;中输入`10`将从购物车小计中扣除$10。 默认情况下，折扣仅适用于购物车小计。 若要将折扣分别应用于小计和运费，请参阅_应用于运费金额&#x200B;_。<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**— 定义客户必须购买才能免费接收数量的数量。 （_[!UICONTROL Discount Amount]_&#x200B;为Y。） <br/>**[!UICONTROL Free Gift]**— 在满足规则条件时，将免费赠品添加到购物车。 Select免费产品和添加到购物车的数量。 ![Adobe Commerce](../assets/adobe-logo.svg)（仅限Adobe Commerce）。 Luma店面不支持此功能。 它可通过[GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)访问，并可在Edge Delivery Services (EDS)店面中使用。 |
 | [!UICONTROL Discount Amount] | （必需）提供的折扣金额。 |
 | [!UICONTROL Maximum Qty Discount is Applied To] | 设置在同一购买中可以应用折扣的最大产品数。 |
 | [!UICONTROL Discount Qty Step (Buy X)] | 设置`X`在`Buy X Get Y Free`促销活动中表示的产品数。 此外，定义必须一起将多少个产品批量添加到购物车中以应用`Fixed amount discount`和`Percent of product price discount`促销。 |
