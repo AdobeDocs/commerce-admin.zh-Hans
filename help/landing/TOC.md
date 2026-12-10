@@ -4,9 +4,9 @@ user-guide-description: 在管理部门工作的 Adobe Commerce 和 Magento Open
 title: Adobe Commerce管理员用户指南
 feature: Admin Workspace
 nudge: true
-source-git-commit: 9d7a4f4e98fe2d2d51261d96a2e072c28925babd
+source-git-commit: 6ad342e7816e7d86db3f1d8854486694b697cf6d
 workflow-type: tm+mt
-source-wordcount: '186'
+source-wordcount: '188'
 ht-degree: 10%
 ---
 # Adobe Commerce管理员用户指南 {#user-guides}
@@ -16,7 +16,7 @@ ht-degree: 10%
 - [Adobe Commerce B2B](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/b2b/guide-overview)
 - [目录管理](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/catalog/guide-overview)
 - [[!DNL Inventory Management]](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/inventory/guide-overview)
-- [使用CCDM的促销服务](https://experienceleague.adobe.com/en/docs/commerce-admin/optimizer/overview)
+- [使用CCDM的促销服务](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/merchandising-with-ccdm/overview)
 - [促销和促销](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/marketing/guide-overview)
 - [AI产品发现](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/ai-product-discovery/guide-overview)
 - [内容和设计](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/content-design/guide-overview)
