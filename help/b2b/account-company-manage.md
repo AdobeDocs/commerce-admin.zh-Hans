@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -83,11 +83,11 @@ _[!UICONTROL Companies]_&#x200B;页面列出了所有当前公司帐户，无论
 
 - 通过在公司帐户记录的&#x200B;**[!UICONTROL Action]**&#x200B;列中选择&#x200B;**[!UICONTROL Edit]**，查看或更改单个公司帐户的配置设置。
 
-  ![选择要应用于选定公司的操作](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![要应用于选定公司的Select操作](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- 使用网格上方的[!UICONTROL Actions]控件中的可用选项查看或更改一组选定的公司帐户**
+- 使用网格上方的[!UICONTROL Actions]控件中可用的选项，查看或更改一组选定的公司帐户。
 
-  ![选择要应用于选定公司的操作](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![要应用于选定公司的Select操作](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 有关应用每个操作的说明，请参阅以下部分。
 
@@ -120,7 +120,7 @@ _[!UICONTROL Companies]_&#x200B;页面列出了所有当前公司帐户，无论
 
 1. 在最右侧的&#x200B;_操作_&#x200B;列中，选择&#x200B;[!UICONTROL **编辑**]。
 
-1. 选择&#x200B;[!UICONTROL **帐户信息**]&#x200B;选项卡。
+1. Select [!UICONTROL **帐户信息**]&#x200B;选项卡。
 
 1. 将&#x200B;[!UICONTROL **客户活动**]&#x200B;设置为`Yes`或`No`。
 
@@ -206,7 +206,7 @@ _[!UICONTROL Companies]_&#x200B;页面列出了所有当前公司帐户，无论
 
 1. 在网格中，查找要编辑的公司记录。
 
-1. 从&#x200B;_[!UICONTROL Action]_&#x200B;列中选择&#x200B;**[!UICONTROL Edit]**。
+1. 来自&#x200B;_[!UICONTROL Action]_&#x200B;列的Select **[!UICONTROL Edit]**。
 
 1. 对公司信息进行必要的更改。
 

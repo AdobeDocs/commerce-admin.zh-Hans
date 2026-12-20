@@ -36,9 +36,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '598'
 ht-degree: 0%
 ---
 # 共享目录概述
@@ -91,6 +91,6 @@ _[!UICONTROL Shared Catalogs]_&#x200B;页提供对用于管理共享目录的工
 | [!UICONTROL Customer Tax Class] | 分配给相应客户组的税分类。 此列未显示在默认网格中，但可通过更改列布局进行添加。 |
 | [!UICONTROL Created At] | 创建共享目录的日期和时间。 |
 | [!UICONTROL Created By] | 创建共享目录的存储管理员的名字和姓氏。 |
-| [!UICONTROL Action] | 列出应用于选定目录的操作。 选项： `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
+| [!UICONTROL Action] | 列出可应用于选定目录的操作。 选项： `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
 
 {style="table-layout:auto"}

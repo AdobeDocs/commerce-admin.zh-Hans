@@ -29,7 +29,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '676'
 ht-degree: 3%
@@ -79,7 +79,7 @@ ht-degree: 3%
 
 1. 完成&#x200B;**[!UICONTROL Company Status Change]**&#x200B;部分：
 
-   - 将&#x200B;**[!UICONTROL Company Status Change for Email Recipient]**&#x200B;设置为[商店联系人](../getting-started/store-details.md#store-email-addresses)，当公司状态发生变化时，将通知该联系人。
+   - 将&#x200B;**[!UICONTROL Company Status Change Email Recipient]**&#x200B;设置为[商店联系人](../getting-started/store-details.md#store-email-addresses)，当公司状态发生变化时，将通知该联系人。
 
    - 在&#x200B;**[!UICONTROL Send Company Status Change Email Copy To]**&#x200B;字段中，输入要接收状态更改通知副本的每个人的电子邮件地址。 请使用逗号分隔多个电子邮件地址。
 

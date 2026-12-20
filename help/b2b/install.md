@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ Adobe Commerce B2B扩展`magento/extension-b2b`适用于所有受支持的Adobe 
 
 >[!ENDSHADEBOX]
 
-使用编辑器安装B2B扩展(`magento/b2b-extension`)。 该扩展是一个编辑器中继包，其中包含可为Adobe Commerce实例启用B2B功能的模块集合。 有关包含的模块的列表，请参阅[B2B包](packages.md)。
+使用编辑器安装B2B扩展(`magento/extension-b2b`)。 该扩展是一个编辑器中继包，其中包含可为Adobe Commerce实例启用B2B功能的模块集合。 有关包含的模块的列表，请参阅[B2B包](packages.md)。
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ Adobe Commerce B2B扩展使用MySQL进行消息队列管理。 下表列出了�
 
 - `--batch-size <value>` — 允许您限制使用者使用的系统资源（CPU、内存）。 使用较小的批会减少资源用量，因此会导致处理速度变慢。  如果指定，则队列中的消息将以`<value>`批次（每批）使用。 此选项仅适用于批处理消费者。 如果未定义`--batch-size`，则批处理使用者将接收队列中的所有可用消息。
 
-有关其他配置选项的信息，请参阅[特定配置](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=zh-Hans#specific-configuration)。
+有关其他配置选项的信息，请参阅[特定配置](https://experienceleague.adobe.com/zh-hans/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration)。
 
 ### 启动消息使用者
 

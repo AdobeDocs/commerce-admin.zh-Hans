@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # 采购订单审批规则
@@ -71,7 +71,7 @@ ht-degree: 0%
 
 1. 如果需要，将规则从&#x200B;**[!UICONTROL Enabled]**&#x200B;更改为&#x200B;**[!UICONTROL Disabled]**。
 
-   该规则默认处于启用状态，但客户可以使用禁用的设置创建规则，然后在准备好强制执行该规则时稍后启用它。
+   默认情况下，该规则处于启用状态，但客户可以使用禁用的设置创建该规则，然后在准备好强制执行该规则时稍后启用它。
 
 1. 对于&#x200B;**[!UICONTROL Rule name]**，为规则输入一个简短但具有描述性的名称，如`Orders less than $100`。
 

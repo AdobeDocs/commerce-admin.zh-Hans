@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1228'
 ht-degree: 0%
@@ -202,8 +202,7 @@ ht-degree: 0%
 
 ## 最佳实践
 
-* &#x200B;
-  * **信用政策管理** — 在管理公司信用时，建立明确的政策来根据客户付款历史记录和业务关系设置信用额度。 定期审查未清余额和支付模式以评估风险，并始终用详细的审计原因记录信贷设置的变化。
+* **信用政策管理** — 在管理公司信用时，建立明确的政策来根据客户付款历史记录和业务关系设置信用额度。 定期审查未清余额和支付模式以评估风险，并始终用详细的审计原因记录信贷设置的变化。
 
 及时处理付款以保持准确的余额，并确保信用货币设置与每个公司的主要业务运营保持一致。
 

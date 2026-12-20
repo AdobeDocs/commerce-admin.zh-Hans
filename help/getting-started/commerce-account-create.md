@@ -35,9 +35,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 456a5854b8cd7af3f29c1b2458f4d965ae44fa32
+source-git-commit: 72e6f71abd46b4e89323275783659c03e9d69c49
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1931'
 ht-degree: 0%
 ---
 # 创建并访问您的[!DNL Commerce]帐户
@@ -80,8 +80,7 @@ ht-degree: 0%
 >
 >使用Adobe ID创建和访问[!DNL Commerce]帐户。
 >
->- 如果您没有[!DNL Commerce]帐户，则可以在注册过程中创建一个。
->- 如果您已有[!DNL Commerce]帐户，但没有Adobe ID，请参阅[登录到您的 [!DNL Commerce] 帐户](#sign-in-to-your-commerce-account)。
+>如果您是新的许可证所有者或2022年8月以来未登录的现有帐户所有者，则必须使用Adobe ID创建或登录，所用电子邮件地址必须与您的MAGE ID相同。 在授予[共享访问权限](#providing-shared-access-to-your-commerce-account)或生成[!DNL Commerce]服务API密钥之前，必须将Adobe ID链接到图像ID。 查看[登录到您的 [!DNL Commerce] 帐户](#sign-in-to-your-commerce-account)。
 
 1. 转到[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login/)。
 
@@ -111,7 +110,9 @@ ht-degree: 0%
 
 ## 登录到您的[!DNL Commerce]帐户 {#sign-in-to-your-commerce-account}
 
-需要Adobe ID才能访问您的[!DNL Commerce]帐户。 如果用户的图像ID帐户时间较长，并且自2022年8月起就没有登录过，则用户必须在登录过程中使用相同的电子邮件地址创建一个Adobe ID。
+需要Adobe ID才能访问您的[!DNL Commerce]帐户。 如果您属于以下任一组，则必须使用与MAGEID相同的电子邮件地址来链接Adobe ID：
+- **新许可证所有者**：您的Commerce许可证最近配置了MAGEID，并且您尚未将其链接到Adobe ID。
+- **旧版帐户持有人**：您拥有旧版MAGEID帐户，并且自2022年8月以来未登录。
 
 1. 转到[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login/)。
 
@@ -160,6 +161,7 @@ ht-degree: 0%
 | 旧映像ID为旧[!DNL Commerce]客户 | 具有历史图像ID，但不具有Adobe ID | 在<https://account.adobe.com>处使用与现有图像ID相同的电子邮件创建一个Adobe ID | 使用&#x200B;**[!UICONTROL Sign in with Adobe ID]**&#x200B;登录[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login) | 现有图像ID已链接到新的Adobe ID |
 | 将帐户转移给新所有者或电子邮件地址 | 正确的路径取决于当前所有者和新所有者是否已具有Adobe ID和图像ID | 在[转移Adobe Commerce帐户](commerce-account-transfer.md)中标识您的转移类型。 某些传输路径使用临时电子邮件地址。 | 完成Adobe ID电子邮件更改后，新所有者会提交支持请求，以便支持团队可以更新帐户记录。 | 新所有者具有[!DNL Commerce]帐户。 云项目所有权不会更改。 |
 | 仅使用云项目登录(accounts.magento.cloud) | 可以访问云项目，但无法访问经典[!DNL Commerce]帐户。 | 继续将Adobe ID用于云项目 | 如果需要商城/许可证，请使用同一Adobe ID登录[[!DNL Commerce] 帐户登录页面](https://account.magento.com/customer/account/login)。 | 已创建经典[!DNL Commerce]帐户和图像ID并将其链接到Adobe ID。 云项目访问权限保持独立。 要连接您的accounts.magento.cloud和Magento.com登录，请参阅[链接Magento.com和accounts.magento.cloud帐户登录](https://experienceleague.adobe.com/zh-hans/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)。 |
+| 具有新配置的MAGEID的新许可证所有者 | 已为您的电子邮件地址创建新的[!DNL Commerce]许可证和MAGEID，但您尚未登录或链接Adobe ID。 | 使用&#x200B;**[!UICONTROL Sign in with Adobe ID]**&#x200B;登录[Commerce帐户登录页面](https://account.magento.com)。 | 输入与许可证上的电子邮件地址相匹配的电子邮件地址，或在account.adobe.com上使用相同的电子邮件地址创建新的Adobe ID。 | 您的Adobe ID已链接到新配置的MAGEID，从而解锁您的[!DNL Commerce]帐户权利并允许您授予共享访问权限。 |
 
 如果您需要[!DNL Commerce]权限，但未看到图像ID，请使用使用与这些权限关联的电子邮件地址的Adobe ID登录到[[!DNL Commerce] 帐户](https://account.magento.com/customer/account/login)。 如果仍不显示图像ID或授权，请联系支持或帐户所有者。
 

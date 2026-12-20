@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # 安全扫描
@@ -204,7 +204,11 @@ ht-degree: 0%
 
 1. 输入要接收已完成扫描和安全更新通知的&#x200B;**[!UICONTROL Email Address]**。
 
-   ![电子邮件地址](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>只有设置站点扫描的帐户才能在[安全扫描仪表板](https://account.magento.com/scanner/websites/grid/)中查看其报告。 其他用户可设置自己的扫描以联机查看报告。 要通过电子邮件共享扫描报告，请在配置自动扫描时，在&#x200B;**[!UICONTROL Receive report notifications and security updates at]**&#x200B;字段中指定收件人。
+
+    ！[电子邮件地址](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. 完成后，单击&#x200B;**[!UICONTROL Submit]**。
 
