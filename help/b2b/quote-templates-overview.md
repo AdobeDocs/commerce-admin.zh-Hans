@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # 报价模板用例和工作流
@@ -84,9 +84,7 @@ ht-degree: 0%
 
   ![卖方从Admin的Quotes网格中启动买方报价](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}
 
-  当卖方创建报价模板时，到期日期（[!UICONTROL Valid until]日期字段）默认为180天。 如果采购员创建了模板，则到期日期为空。  在将模板发送回采购员进行复查之前，采购员必须设置到期日期。
-
-  当卖方创建报价模板时，到期日期（*[!UICONTROL Valid until]*&#x200B;日期字段）默认为180天。 如果采购员创建了模板，则到期日期为空。  在将模板发送回采购员进行复查之前，采购员必须设置到期日期。
+  当卖方创建报价模板时，到期日期（*[!UICONTROL Valid until]*&#x200B;日期字段）默认为180天。 如果采购员创建了模板，则到期日期为空。 在将模板发回卖方进行审阅之前，买方必须设置到期日期。
 
 **步骤2：报价审核和协商（审核）**
 
