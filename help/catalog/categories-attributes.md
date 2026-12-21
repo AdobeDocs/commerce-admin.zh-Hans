@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->此功能适用于云端上的&#x200B;**Adobe Commerce或通过[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)与Adobe Commerce Optimizer集成的内部部署**。
+>此功能适用于云端上的&#x200B;**Adobe Commerce或通过[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/zh-hans/docs/commerce/aco-optimizer-connector/overview)与Adobe Commerce Optimizer集成的内部部署**。
 
 类别属性是用于描述目录中的类别的附加字段。 例如，您可以为类别子标题或摘要添加字段。 存储配置定义在配置类别时可用的属性。
 
