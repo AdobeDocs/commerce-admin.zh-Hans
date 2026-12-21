@@ -29,14 +29,20 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # 转移Adobe Commerce帐户
 
 随着业务职责变化，您可能需要将您的Adobe Commerce帐户转移给新所有者或其他电子邮件地址。 此转移需要更改与该帐户关联的主要用户电子邮件。
+
+>[!NOTE]
+>
+>仅对同一组织内用户之间的标准许可证传输使用下面的步骤。
+>
+>如果转让涉及新合同或组织变更，如重组、合并或收购，请参阅[因重组而转让许可证](https://experienceleague.adobe.com/zh-hans/docs/experience-cloud-kcs/kbarticles/ka-25234)或[提交支持请求](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)。 包含您的合同详细信息，以便Adobe Commerce支持人员能够评估您的帐户结构。
 
 以下信息介绍了转移Adobe Commerce帐户(MAGEID)的过程。 它不包括对Adobe Commerce的云基础架构项目所有权或[!DNL New Relic]所有权的更改。 有关云项目访问权限的详细信息，请参阅《云基础架构上的Commerce指南》_中的[管理用户访问权限](https://experienceleague.adobe.com/zh-hans/docs/commerce-on-cloud/user-guide/project/user-access)_。
 
@@ -198,11 +204,14 @@ ht-degree: 0%
 
 新所有者验证电子邮件地址后，请继续[最后步骤](#final-steps)，以便Adobe Commerce支持可以更新帐户记录，如[[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/)配置文件。
 
-## 需要您的帐户转移帮助?**
+## 需要帮助您转移帐户？
 
-如果上述传输类型均与您的情况不匹配，或者您无法访问当前所有者的电子邮件地址，请提交Adobe Commerce支持票证。
+如果符合以下任何条件，请提交Adobe Commerce支持工单：
+* 您的许可证转让涉及新合同或组织变更，如重组、重组、合并或收购。 有关指导，请参阅[由于重组而转移的许可证](https://experienceleague.adobe.com/zh-hans/docs/experience-cloud-kcs/kbarticles/ka-25234)。
+* 以上传输类型均与您的情况不符。
+* 您无法访问当前所有者的电子邮件地址，并且IT团队无法设置电子邮件转发。
 
-在您的请求中，说明哪种传输类型不适用，以及当前所有者的电子邮件是否可以访问。 包括当前所有者和新所有者的MAGEID、Adobe ID以及关联的电子邮件地址（如果已知）。 Adobe支持人员可以检查您的情况，并就后续步骤向您提供建议。
+在您的[支持请求](https://experienceleague.adobe.com/zh-hans/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)中，请解释为什么您的传输不属于标准传输类型。 包括您拥有的任何合同详细信息，以及当前所有者和新所有者的MAGEID、Adobe ID和相关电子邮件地址（如果已知）。
 
 ## 最后步骤
 
