@@ -56,7 +56,7 @@ ht-degree: 0%
 
 ## 管理类别属性
 
-_[!UICONTROL Category Attributes]_页面显示可用于类别的属性。
+_[!UICONTROL Category Attributes]_&#x200B;页面显示可用于类别的属性。
 
 ![类别属性网格](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ _[!UICONTROL Category Attributes]_页面显示可用于类别的属性。
 
 {style="table-layout:auto"}
 
-使用[筛选器控件](../getting-started/admin-grid-controls.md)在网格中查找类别属性。 使用&#x200B;_[!UICONTROL Action]_列中的&#x200B;**[!UICONTROL Select]**菜单管理属性。
+使用[筛选器控件](../getting-started/admin-grid-controls.md)在网格中查找类别属性。 使用&#x200B;_[!UICONTROL Action]_&#x200B;列中的&#x200B;**[!UICONTROL Select]**&#x200B;菜单管理属性。
 
 ## 创建类别属性
 
