@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # 类别概述
 
 在将产品添加到目录之前，您应该建立目录的基本类别结构。 可将产品分配到零个或多个类别。 通常，在将产品添加到目录之前，会预先创建类别。 但是，您也可以在创建产品时即时添加类别&#x200B;__。 目录的类别结构由存储的主菜单（或[顶部导航](navigation-top.md)）反映。
@@ -57,9 +55,11 @@ ht-degree: 3%
 >
 >受限管理员无权访问根类别，且无法创建子类别，除非他们有权访问所有网站。
 
+类别属性提供了其他字段，可用于描述目录中的类别。 配置类别时可用的属性作为存储视图配置的一部分进行创建和管理。 若要了解详细信息，请参阅[类别属性](categories-attributes.md)。
+
 ## 资源疑难解答
 
 要获得有关类别问题疑难解答的帮助，请参阅以下Commerce支持知识库文章：
 
-- [未保存对类别所做的更改](https://experienceleague.adobe.com/zh-hans/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
-- [启用Fastly的子页面上不显示主菜单（类别）](https://experienceleague.adobe.com/zh-hans/docs/experience-cloud-kcs/kbarticles/ka-40708)
+- [未保存对类别所做的更改](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
+- [启用Fastly的子页面上不显示主菜单（类别）](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40708)

@@ -4,9 +4,9 @@ user-guide-description: 有关Adobe Commerce、Magento Open Source管理员和�
 breadcrumb-title: 目录管理
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [管理搜索词](search-terms.md)
 + 类别 {#categories}
   + [类别概述](categories.md)
+  + [类别属性](categories-attributes.md)
   + [根类别和层次结构](category-root.md)
   + [隐藏的类别](category-hidden.md)
   + 创建和更新类别 {#create}
@@ -96,4 +97,4 @@ ht-degree: 1%
     + [创建和删除属性](attribute-product-create.md)
     + [批量更新](bulk-product-attribute-update.md)
     + [属性集](attribute-sets.md)
-+ [返回到管理员用户指南](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/user-guides/home)
++ [返回到管理员用户指南](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)

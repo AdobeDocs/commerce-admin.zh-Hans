@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # 创建类别
 
 目录的类别结构就像一个上下颠倒的树，其根位于顶部。 树的每一部分都可以展开和折叠。 任何禁用或隐藏的类别都会呈灰显状态。 第一级别（[根](category-root.md)之下）的类别通常在[主菜单](navigation-top.md)中显示为选项。 您可以根据配置中设置的最大菜单深度，根据需要创建任意数量的其他子类别。 可以将类别拖放到树中的其他位置。 类别ID编号显示在页面顶部的类别名称后面的括号中。
@@ -55,7 +53,7 @@ ht-degree: 0%
 
 ### 类别结构
 
-主菜单中的类别结构可能会影响客户体验和性能。 作为最佳实践，您应该确定一个首要的顶级类别，并避免其他类别具有相同名称。 例如，不要在不同部门（如`Clothing/Kids`、`Shoes/Kids`、`Accessories/Kids`）下为“儿童”组织多个类别。 更高效的方法是先创建顶层父类别`Kids`，然后创建下面所需的子类别。 与类别结构保持一致，对目录中的所有产品类型使用相同的方法。
+主菜单中的类别结构可能会影响客户体验和性能。 作为最佳实践，请确定一个首要的顶级类别，并避免使用具有相同名称的其他类别。 例如，不要在不同部门（如`Clothing/Kids`、`Shoes/Kids`、`Accessories/Kids`）下为“儿童”组织多个类别。 更高效的方法是先创建顶层父类别`Kids`，然后创建下面所需的子类别。 与类别结构保持一致，对目录中的所有产品类型使用相同的方法。
 
 ### 业务规则和自动化
 
@@ -65,7 +63,7 @@ ht-degree: 0%
 - `[Category Path: Men/Shirts/Polos]`
 - `[Child Category: Polos]`
 
-必须明确定义分类关系，例如：
+必须清楚地定义分类关系，例如：
 
 - 父类别
 - 子类别
@@ -83,7 +81,7 @@ ht-degree: 0%
 
 1. 在&#x200B;_管理员_&#x200B;侧边栏上，转到&#x200B;**[!UICONTROL Catalog]** > **[!UICONTROL Categories]**。
 
-1. 设置&#x200B;**[!UICONTROL Store View]**&#x200B;以确定新类别在何处可用。
+1. 要确定新类别在何处可用，请设置&#x200B;**[!UICONTROL Store View]**。
 
 1. 在类别树中，选择新类别的父类别。
 
@@ -145,17 +143,17 @@ ht-degree: 0%
    - `Static Block Only`
    - `Static Block and Products`
 
-1. 如果希望类别页面包含分层导航的&#x200B;_`Filter by Attribute`_部分，请将&#x200B;**[!UICONTROL Anchor]**&#x200B;设置为`Yes`。
+1. 如果希望类别页面包含分层导航的&#x200B;_`Filter by Attribute`_部分，请将&#x200B;**[!UICONTROL Anchor]**设置为`Yes`。
 
-1. 对于&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;选项，请选择一个或多个可供客户对列表进行排序的可用值。 此设置不适用于[!DNL Live Search] [产品列表页面小组件](https://experienceleague.adobe.com/zh-hans/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 对于&#x200B;**[!UICONTROL Available Product Listing Sort By]**&#x200B;选项，请选择一个或多个可供客户对列表进行排序的可用值。 此设置不适用于[!DNL Live Search] [产品列表页面小组件](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
-   默认情况下，将包含所有可用值。 取消选中&#x200B;**[!UICONTROL Use All]**&#x200B;复选框以更改选择。 例如，值可能包括：
+   默认情况下，将包含所有可用值。 要更改选择，请取消选中&#x200B;**[!UICONTROL Use All]**&#x200B;复选框。 例如，值可能包括：
 
    - `Position`
    - `Product Name`
    - `Price`
 
-1. 要设置类别的默认排序顺序，请选择&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此设置不适用于[!DNL Live Search] [产品列表页面小组件](https://experienceleague.adobe.com/zh-hans/docs/commerce/live-search/live-search-storefront/plp-styling)。
+1. 要设置类别的默认排序顺序，请选择&#x200B;**[!UICONTROL Default Product Listing Sort By]**&#x200B;值。 此设置不适用于[!DNL Live Search] [产品列表页面小组件](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling)。
 
 1. 要更改默认分层导航[价格步骤](navigation-layered.md#configure-price-navigation)设置，请执行以下操作：
 
@@ -219,7 +217,26 @@ ht-degree: 0%
 
    ![类别权限](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## 步骤8：完成设计设置
+## 步骤8：分配自定义属性值
+
+>[!NOTE]
+>
+>此功能适用于云端上的&#x200B;**Adobe Commerce或通过[[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)与Adobe Commerce Optimizer集成的内部部署**。
+
+类别属性是描述目录中的类别的字段。 例如，类别可能具有子标题或摘要。 配置类别时可用的属性由存储视图配置决定。
+有关创建和管理这些属性的详细信息，请参阅[类别属性](categories-attributes.md)。
+
+1. 展开&#x200B;**[!UICONTROL Custom Attributes]**&#x200B;部分的![扩展选择器](../assets/icon-display-expand.png)。
+
+1. 为每个属性输入或选择一个值：
+
+   - 在[!UICONTROL Text Field]或[!UICONTROL Text Area]中输入文本。
+   - 针对[!UICONTROL Yes/No]属性的Select `Yes`或`No`。
+   - 输入或选择[!UICONTROL Date]属性的日期。
+
+1. 单击&#x200B;**[!UICONTROL Save]**。
+
+## 步骤9：完成设计设置
 
 1. 展开&#x200B;**[!UICONTROL Design]**&#x200B;部分的![扩展选择器](../assets/icon-display-expand.png)。
 
@@ -239,7 +256,7 @@ ht-degree: 0%
 
 1. ![Magento Open Source](../assets/open-source.svg)（仅限Magento Open Source）要计划在特定时间段进行设计更新，请执行以下操作：
 
-   - 展开&#x200B;_[!UICONTROL Schedule Design Update]_&#x200B;部分。
+   - 展开&#x200B;_[!UICONTROL Schedule Design Update]_部分。
 
    - 使用日历（![日历图标](../assets/icon-calendar.png)）选择计划更新&#x200B;**[!UICONTROL from]**&#x200B;和&#x200B;**[!UICONTROL to]**&#x200B;日期。
 
