@@ -1,7 +1,7 @@
 ---
-source-git-commit: aca1cdcd0ae29b9b6679e2afe8207af6c9200f7d
+source-git-commit: ca667aa61b9c20d87b18218fd3147163c13cd7a8
 workflow-type: tm+mt
-source-wordcount: '728'
+source-wordcount: '629'
 ht-degree: 1%
 ---
 # 新增功能模板
@@ -21,5 +21,3 @@ ht-degree: 1%
 | 添加了[存储信用角色资源](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources)，以控制哪些管理员用户可以管理存储信用。 | 重大更新 | [2026年10月29日](https://github.com/AdobeDocs/commerce-admin.en/commit/72b270ab3fd062fab4268bd4667d61ccab4d8676) |
 | 更新了Unified Shell界面的管理员用户指南： <br/> — 修订了导航说明并刷新了指南中的屏幕截图，包括[Admin侧栏](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/start/admin/tools/admin-menu)引用及其仅限SaaS的应用程序管理条目。<br/> — 阐明了Adobe Commerce as a Cloud Service的[内容和设计功能](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/content-design/guide-overview)，包括产品图像水印和事务性电子邮件。 | 重大更新 | [2026年10月27日](https://github.com/AdobeDocs/commerce-admin.en/commit/d6950d5fa02a2b50e3b481afe36f232da35560b5) |
 | 添加了有关Adobe Unified Experience中[Commerce管理员的文档](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/start/admin/admin-unified-experience)，这是Adobe Commerce as a Cloud Service客户的新Commerce管理员界面。 本文档介绍了更新的Commerce管理员导航菜单，以及如何使用Adobe Unified Experience界面、切换组织、产品和实例，以及使用共享导航、帮助、通知和帐户控件。 | 新主题 | [2026年10月26日](https://github.com/AdobeDocs/commerce-admin.en/commit/2e3b71207ddf49a1b80661f4174a8e892a361e61) |
-| 向[B2B发行说明](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/b2b/release-notes)中添加了Adobe Commerce B2B 1.5.4-alpha1修复问题详细信息，这些详细信息按具有可用GitHub引用的组件分组。 | 发行说明 | [2026年10月13日](https://github.com/AdobeDocs/commerce-admin.en/commit/1e12f5ec4271d0f11872bfca56e73efa843aba82) |
-| 更新了[目录扩充](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/catalog/products/catalog-enrichment)，其中包含有关通过Adobe IMS登录到目录扩充的指导，澄清了Commerce IMS组织与拥有Adobe Brand Visibility权利的组织之间的区别，并刷新了屏幕截图。 | 重大更新 | [2026年10月13日](https://github.com/AdobeDocs/commerce-admin.en/commit/071b39214ebbd52a656e2f9278dc6696455cb856) |
