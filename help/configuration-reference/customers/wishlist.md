@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 3%
+source-wordcount: '293'
+ht-degree: 4%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
 
@@ -52,6 +52,7 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | 商店视图 | 为您的商店激活愿望清单模块。 选项： `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | 商店视图 | 在侧栏中指定希望列表的可见性。 <br/>选项： `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | 网站 | ![Adobe Commerce](../../assets/adobe-logo.svg)（仅限Adobe Commerce as a Cloud Service）确定购物者是否可以将缺货产品添加到愿望清单。 此设置仅影响愿望清单行为。 它不会更改目录可见性或产品销售性。 选项： `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | 商店视图 | ![Adobe Commerce](../../assets/adobe-logo.svg)（仅限Adobe Commerce）当设置为`Yes`时，允许客户创建和维护多个愿望清单。 选项： `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | 商店视图 | ![Adobe Commerce](../../assets/adobe-logo.svg)（仅限Adobe Commerce）如果启用了多个愿望清单，将确定客户可以与其帐户关联的最大愿望清单数量。 |
 
